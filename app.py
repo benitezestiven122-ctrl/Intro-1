@@ -1,3 +1,10 @@
 import streamlit as st
+from PIL import image
 
 st.title("HOLAA!!! Mi nombre es Steve B")
+
+st.header("Aqui en este espaico esta haciendo mucho calor")
+st.write("Medellín basta")
+image = Image.open('perroventi.jpg')
+st.image()
+
