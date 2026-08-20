@@ -5,6 +5,6 @@ st.title("HOLAA!!! Mi nombre es Steve B")
 
 st.header("Aqui en este espaico esta haciendo mucho calor")
 st.write("Medellín basta")
-image = Image.open('perroventi.jpg')
+image = Image.open('Perroventi.jpg')
 st.image()
 
