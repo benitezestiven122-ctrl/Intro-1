@@ -12,21 +12,21 @@ texto= st.text_input('escribe algo', 'perra')
 st.write('El texto escrito es', texto)
 
 st.subheader("ahora usamos 2 columnas")
-col1, col2 = st.columns(2
+col1, col2 = st.columns(2)
 
 with col1:
-    st.subheader("esta es la columna 1")
-    st.write("las interfases empeoran la vidad")
-    resp = st.check('Estoy de acuerdo')
+    st.subheader("Esta es la primera columna")
+    st.write("Las interfaces multimodales mejoran la experiencia de usuario")
+    resp = st.checkbox('Estoy de acuerdo')
     if resp:
-      st.write('correcto')
-
+      st.write('Correcto!')
+      
 with col2:
-    st.subheader("esta es la segunda columna")
-    modo = st.radio("cual es tu modalidad", ('Visual', 'auditiva', 'Tactil'))
-    if modo == 'Visual':
-        st.write('la vista fundamental para tu interfaz')
-    if modo == 'auditiva':
-        st.write('la audicion fundamental para tu interfaz')
-    if modo == 'Tactil':
-        st.write('el tacto fundamental para tu interfaz')
+      st.subheader("Esta es la segunda columna")
+      modo = st.radio("Que Modalidad es la principal en tu interfaz", ('Visual', 'auditiva', 'Táctil'))
+      if modo == 'Visual':
+        st.write('La vista es fundamental para tu interfaz')
+      if modo == 'auditiva':
+        st.write('La audición es fundamental para tu interfaz')
+      if modo == 'Táctil':
+        st.write('El tacto es fundamental para tu interfaz')
