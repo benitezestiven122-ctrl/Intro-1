@@ -12,6 +12,7 @@ texto= st.text_input('escribe algo', 'perra')
 st.write('El texto escrito es', texto)
 
 st.subheader("ahora usamos 2 columnas")
+col1, col2 = st.columns(2
 
 with col1:
     st.subheader("esta es la columna 1")
