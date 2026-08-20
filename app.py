@@ -21,11 +21,11 @@ with col1:
       st.write('correcto')
 
 with col2:
-  st.subheader("esta es la segunda columna")
-  modo = st.radio("cual es tu modalidad", ('Visual', 'auditiva', 'Tactil'))
-  if modo == 'Visual':
-    st.write('la vista fundamental para tu interfaz')
-  if modo == 'auditiva':
-   st.write('la audicion fundamental para tu interfaz')
-  if modo == 'Tactil':
-    st.write('el tacto fundamental para tu interfaz')
+    st.subheader("esta es la segunda columna")
+    modo = st.radio("cual es tu modalidad", ('Visual', 'auditiva', 'Tactil'))
+    if modo == 'Visual':
+        st.write('la vista fundamental para tu interfaz')
+    if modo == 'auditiva':
+        st.write('la audicion fundamental para tu interfaz')
+    if modo == 'Tactil':
+        st.write('el tacto fundamental para tu interfaz')
